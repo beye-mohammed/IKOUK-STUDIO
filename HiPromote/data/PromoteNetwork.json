@@ -75,51 +75,38 @@
     "enabled": true,
     "bannerType": [
       {
-        "title": "My AppGallery",
-        "contentView": "https://zikapps.netlify.app",
-        "openUrl": "https://beye-mohammed.github.io/IKOUK-STUDIO/HiPromote/Appgalley_Banner.html"
-      },
-      {
-        "title": "Open Link",
-        "contentView": "https://beye-mohammed.github.io/IKOUK-STUDIO/HiPromote/open_link.html",
-        "openUrl": "https://zikapps.netlify.app"
-      }
+        "title": "SpaceStan Trending Banner",
+        "contentView": "https://spacestan.app",
+        "openUrl": "https://promotestan.netlify.app/trends/banner"
+      }    
     ],
     "interstitialType": [
       {
-         "title": "Hi StreamPlus",
-        "contentView": "https://appgallery.huawei.com/app/C116767699",
-        "description": "StreamPlus Trending Promote",
-        "contentUrl": "https://ikouk-studio.netlify.app/HiPromote/tmdb_trending.html"
+        "title": "SpaceStan Trending Interstitial",
+        "contentView": "https://spacestan.app",
+        "description": "SpaceStan Trending Games Interstitial",
+        "contentUrl": "https://promotestan.netlify.app/trends/interstitial"
       },
       {
-        "title": "Anime Trending - Interstitial",
-        "contentView": "https://zikapps.netlify.app",
-        "description": "Anime Trending Promote",
-        "contentUrl": "https://beye-mohammed.github.io/IKOUK-STUDIO/HiPromote/trending_now.html"
-      },
-      {    
-        "title": "Open - Interstitial",
-        "contentView": "https://beye-mohammed.github.io/IKOUK-STUDIO/HiPromote/open_link.html",
-        "description": "Open Link Promote",
-        "contentUrl": "https://beye-mohammed.github.io/IKOUK-STUDIO/HiPromote/open_link.html"
+        "title": "SpaceStan Video Interstitial",
+        "contentView": "https://spacestan.app",
+        "description": "SpaceStan Trial Video Interstitial",
+        "contentUrl": "https://promotestan.netlify.app/trends-video/interstitial"
       }
-      
     ],
     "nativeType": [
       {
-        "title": "Open Link HTML",
-        "contentView": "https://beye-mohammed.github.io/IKOUK-STUDIO/HiPromote/open_link.html",
-        "contentUrl": "https://beye-mohammed.github.io/IKOUK-STUDIO/HiPromote/open_link.html",
-        "previewSmall": "https://beye-mohammed.github.io/IKOUK-STUDIO/HiPromote/open_link.html"
+        "title": "SpaceStan Trending Native",
+        "contentView": "https://spacestan.app",
+        "contentUrl": "https://promotestan.netlify.app/trends/native",
+        "previewSmall": "https://promotestan.netlify.app/trends/native"
       },
       {
-        "title": "Appgalley Native HTML",
-        "contentView": "https://beye-mohammed.github.io/IKOUK-STUDIO/HiPromote/Appgalley_Banner.html",
-        "contentUrl": "https://beye-mohammed.github.io/IKOUK-STUDIO/HiPromote/Appgalley_Banner.html",
-        "previewSmall": "https://beye-mohammed.github.io/IKOUK-STUDIO/HiPromote/Appgalley_Banner.html"
+        "title": "SpaceStan Video Native",
+        "contentView": "https://spacestan.app",
+        "contentUrl": "https://promotestan.netlify.app/trends-video/native",
+        "previewSmall": "https://promotestan.netlify.app/trends-video/native"
       }
-      
     ]
   }
 }
