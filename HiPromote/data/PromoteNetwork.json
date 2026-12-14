@@ -76,8 +76,8 @@
     "bannerType": [
       {
         "title": "My AppGallery",
-        "contentView": "https://beye-mohammed.github.io/IKOUK-STUDIO/HiPromote/Appgalley_Banner.html",
-        "openUrl": "https://zikapps.netlify.app"
+        "contentView": "https://zikapps.netlify.app",
+        "openUrl": "https://beye-mohammed.github.io/IKOUK-STUDIO/HiPromote/Appgalley_Banner.html"
       },
       {
         "title": "Open Link",
