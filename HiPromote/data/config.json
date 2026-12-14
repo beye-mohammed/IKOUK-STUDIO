@@ -1094,19 +1094,27 @@
         },
         {
           "id": "visit_nature",
-          "title": "Discover Wildlife Facts",
-          "targetUrl": "https://www.nationalgeographic.com/",
+          "title": "Trending Games",
+          "targetUrl": "https://promotestan.netlify.app/trends/interstitial",
           "requiredDurationSeconds": 60,
           "coinsReward": 50,
-          "dailyLimit": 1
+          "dailyLimit": 2
         },
         {
           "id": "visit_space",
-          "title": "Astronomy Picture of the Day",
-          "targetUrl": "https://apod.nasa.gov/apod/astropix.html",
+          "title": "Free Games",
+          "targetUrl": "https://spacestan.app/",
           "requiredDurationSeconds": 20,
           "coinsReward": 45,
-          "dailyLimit": 2
+          "dailyLimit": 5
+        },
+        {
+          "id": "visit_space",
+          "title": "Trending Games",
+          "targetUrl": "https://promotestan.netlify.app/trends-video/interstitial",
+          "requiredDurationSeconds": 60,
+          "coinsReward": 45,
+          "dailyLimit": 5
         }
       ]
     },
@@ -1244,7 +1252,7 @@
         "description": "Watch 2 video clips to earn coins",
         "coinReward": 100,
         "taskType": "watch_ads",
-        "targetCount": 2
+        "targetCount": 10
       },
       {
         "id": "task_visit_site",
@@ -1252,7 +1260,7 @@
         "description": "Complete 1 website exploration countdown",
         "coinReward": 50,
         "taskType": "visit_site",
-        "targetCount": 1
+        "targetCount": 10
       }
     ],
     "video_tasks": [
