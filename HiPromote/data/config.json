@@ -1077,22 +1077,6 @@
       "enabled": true,
       "tasks": [
         {
-          "id": "visit_tech_news",
-          "title": "Explore Tech World",
-          "targetUrl": "https://news.ycombinator.com/",
-          "requiredDurationSeconds": 60,
-          "coinsReward": 40,
-          "dailyLimit": 1
-        },
-        {
-          "id": "visit_wikipedia",
-          "title": "Learn On Wikipedia",
-          "targetUrl": "https://en.wikipedia.org/wiki/Special:Random",
-          "requiredDurationSeconds": 60,
-          "coinsReward": 35,
-          "dailyLimit": 1
-        },
-        {
           "id": "visit_nature",
           "title": "Trending Games",
           "targetUrl": "https://promotestan.netlify.app/trends/interstitial",
@@ -1282,17 +1266,17 @@
         "id": "yt_video_1",
         "title": "YOUTUBE VIDEO",
         "type": "youtube_video",
-        "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "url": "https://promotestan.netlify.app/trends-video/interstitial",
         "coinsReward": 50,
         "durationSeconds": 30
       },
       {
         "id": "yt_video_2",
-        "title": "TECH HIGHLIGHT",
+        "title": "2027 TRENDING GAMES",
         "type": "youtube_video",
-        "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-        "coinsReward": 50,
-        "durationSeconds": 45
+        "url": "https://promotestan.netlify.app/trends-video/interstitial",
+        "coinsReward": 100,
+        "durationSeconds": 60
       }
     ],
     "app_offers": []
